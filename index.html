@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pedidos Hamlet</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Pedidos Hamlet 🛍️🛒</h1>
+    <div class="container">
+        <form id="pedido-form">
+            <label>Cliente</label>
+            <input type="text" id="cliente" required>
+            <label>Producto</label>
+            <select id="producto" required>
+                <option value="Pizza">Pizza</option>
+                <option value="Hamburguesa">Hamburguesa</option>
+                <option value="Ensalada">Ensalada</option>
+            </select>
+            <label>Precio</label>
+            <input type="number" id="precio" required>
+            <label>Imagen</label>
+            <input type="text" id="imagen" placeholder="URL de la imagen">
+            <label>Descripcion</label>
+            <input type="text" id="descripcion">
+            <button type="submit" id="guardar-btn">Guardar Pedido</button>
+        </form>
+        <label>Buscar producto:</label>
+        <input type="text" id="buscador" placeholder="nombre del producto">
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Cliente</th>
+                    <th>Producto</th>
+                    <th>Precio</th>
+                    <th>Imagen</th>
+                    <th>Descripcion</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="tabla-pedidos"></tbody>
+        </table>
+    </div>
+    <script src="localstorage.js"></script>
+</body>
+</html>
